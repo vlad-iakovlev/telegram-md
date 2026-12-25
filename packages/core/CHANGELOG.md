@@ -1,5 +1,11 @@
 # @telegram-md/core
 
+## 1.0.1
+
+### Patch Changes
+
+- [#435](https://github.com/vlad-iakovlev/telegram-md/pull/435) [`b6e8de2`](https://github.com/vlad-iakovlev/telegram-md/commit/b6e8de25671d83b62a90dc244074556d95bb2a18) Thanks [@jenam977-dot](https://github.com/jenam977-dot)! - Escape backslashes
+
 ## 1.0.0
 
 ### Major Changes

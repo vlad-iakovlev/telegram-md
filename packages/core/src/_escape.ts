@@ -1,2 +1,2 @@
 export const _escape = (text: string) =>
-  text.replace(/([_*[\]()~`>#+\-=|{}.!])/g, '\\$1')
+  text.replace(/([_*[\]()~`>#+\-=|{}.!\\])/g, '\\$1')

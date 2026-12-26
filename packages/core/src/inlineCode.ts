@@ -1,3 +1,4 @@
+import { _isEmpty } from './_isEmpty.js'
 import { _toMarkdown } from './_toMarkdown.js'
 import { Markdown } from './markdown.js'
 
@@ -7,7 +8,7 @@ import { Markdown } from './markdown.js'
  * md.inlineCode('inline fixed-width code') // => Markdown with value '`inline fixed\\-width code`'
  */
 export const inlineCode = (code: unknown): Markdown => {
-  if (!code) {
+  if (_isEmpty(code)) {
     return _toMarkdown()
   }
 

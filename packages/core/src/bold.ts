@@ -1,3 +1,4 @@
+import { _isEmpty } from './_isEmpty.js'
 import { _toMarkdown } from './_toMarkdown.js'
 import { Markdown } from './markdown.js'
 
@@ -7,7 +8,7 @@ import { Markdown } from './markdown.js'
  * md.bold('bold *text') // => Markdown with value '*bold \*text*'
  */
 export const bold = (text: unknown): Markdown => {
-  if (!text) {
+  if (_isEmpty(text)) {
     return _toMarkdown()
   }
 

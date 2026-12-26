@@ -1,3 +1,4 @@
+import { _isEmpty } from './_isEmpty.js'
 import { _toMarkdown } from './_toMarkdown.js'
 import { Markdown } from './markdown.js'
 
@@ -11,7 +12,7 @@ import { Markdown } from './markdown.js'
  * // => Markdown with value '```python\npre\\-formatted fixed\\-width code block written in the Python\n```'
  */
 export const codeBlock = (code: unknown, language = ''): Markdown => {
-  if (!code) {
+  if (_isEmpty(code)) {
     return _toMarkdown()
   }
 

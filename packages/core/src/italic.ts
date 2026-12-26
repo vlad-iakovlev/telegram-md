@@ -1,3 +1,4 @@
+import { _isEmpty } from './_isEmpty.js'
 import { _toMarkdown } from './_toMarkdown.js'
 import { Markdown } from './markdown.js'
 
@@ -7,7 +8,7 @@ import { Markdown } from './markdown.js'
  * md.italic('italic *text') // => Markdown with value '_italic \*text_'
  */
 export const italic = (text: unknown): Markdown => {
-  if (!text) {
+  if (_isEmpty(text)) {
     return _toMarkdown()
   }
 

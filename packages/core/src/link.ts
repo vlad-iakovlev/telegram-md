@@ -1,3 +1,4 @@
+import { _isEmpty } from './_isEmpty.js'
 import { _toMarkdown } from './_toMarkdown.js'
 import { Markdown } from './markdown.js'
 
@@ -11,15 +12,15 @@ import { Markdown } from './markdown.js'
  * // => Markdown with value '[inline mention of a user](tg://user?id\\=123456789)'
  */
 export const link = (name: unknown, url: unknown): Markdown => {
-  if (!name && !url) {
+  if (_isEmpty(name) && _isEmpty(url)) {
     return _toMarkdown()
   }
 
-  if (!name) {
+  if (_isEmpty(name)) {
     return _toMarkdown(url)
   }
 
-  if (!url) {
+  if (_isEmpty(url)) {
     return _toMarkdown(name)
   }
 

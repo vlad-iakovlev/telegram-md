@@ -25,10 +25,10 @@
     "compile": "tsc --noEmit"
   },
   "dependencies": {
-    "@telegram-md/core": "^1.0.0"
+    "@telegram-md/core": "^1.0.1"
   },
   "devDependencies": {
-    "grammy": "^1.48.0",
+    "grammy": "^1.48.1",
     "typescript": "^6.0.3"
   }
 }

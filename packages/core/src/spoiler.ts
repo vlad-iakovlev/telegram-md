@@ -1,3 +1,4 @@
+import { _isEmpty } from './_isEmpty.js'
 import { _toMarkdown } from './_toMarkdown.js'
 import { Markdown } from './markdown.js'
 
@@ -7,7 +8,7 @@ import { Markdown } from './markdown.js'
  * md.spoiler('spoiler') // => Markdown with value '||spoiler||'
  */
 export const spoiler = (text: unknown): Markdown => {
-  if (!text) {
+  if (_isEmpty(text)) {
     return _toMarkdown()
   }
 
